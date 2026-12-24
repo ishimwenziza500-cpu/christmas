@@ -1,0 +1,50 @@
+ :root {
+  --navy:#07152b; --navy2:#102744; --gold:#e8c77b; --cream:#fff8e9;
+  --muted:#c2cbd8; --red:#9d3340;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 38%,#1a3b5a 0%,#0b203a 42%,#050d1b 100%);color:var(--cream);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+.sky-glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 20%,rgba(255,221,151,.10),transparent 34%);z-index:0}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.snowflake{position:absolute;top:-20px;color:#fff;opacity:.8;text-shadow:0 0 8px #fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+.topbar{height:76px;padding:0 clamp(20px,6vw,90px);display:flex;align-items:center;justify-content:space-between;position:relative;z-index:6;border-bottom:1px solid #ffffff12}
+.brand{font-size:11px;letter-spacing:3px;color:#e9d8ae;text-decoration:none;font-weight:700}.brand span{color:var(--gold);font-size:18px;vertical-align:-2px;margin-right:8px}
+.music-btn{border:1px solid #ffffff35;background:#ffffff0b;color:#e8e1d2;border-radius:30px;padding:9px 15px;font:500 11px "DM Sans";letter-spacing:.5px;cursor:pointer;display:flex;gap:9px;align-items:center}.music-btn:hover{background:#ffffff18}.music-btn span:first-child{color:var(--gold);font-size:16px}
+main{position:relative;z-index:1}.screen{min-height:calc(100vh - 125px);padding:65px 20px 45px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.eyebrow{font-size:9px;letter-spacing:3px;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:13px}.eyebrow span{height:1px;width:25px;background:#b9975c}
+h1,h2,h3,.hello{font-family:"Cormorant Garamond",serif;font-weight:500}
+h1{font-size:clamp(45px,7vw,83px);line-height:.93;letter-spacing:-2px;margin:25px 0 17px}h1 em,h2 em{font-weight:500;color:var(--gold)}
+.intro{color:#c5cfdb;font-size:14px;line-height:1.8;margin:0}
+.village{height:250px;width:min(680px,95vw);position:relative;margin:28px auto 18px;overflow:hidden;border-bottom:1px solid #d9e9f5a0;background:linear-gradient(180deg,#112b49aa,#152f49aa 75%,#dbeaf0 75%,#f5f8f7 100%);border-radius:4px 4px 0 0}
+.moon{position:absolute;width:48px;height:48px;border-radius:50%;background:#f5e8c8;box-shadow:0 0 30px #f4dfb0aa;right:17%;top:28px}
+.starfield{position:absolute;top:18px;left:7%;right:7%;color:#f8e8c2;font-size:13px;letter-spacing:8px;white-space:nowrap;opacity:.8}
+.mountain{position:absolute;bottom:57px;width:0;height:0;border-left:190px solid transparent;border-right:190px solid transparent;border-bottom:150px solid #24445c;opacity:.85}.m1{left:-100px}.m2{right:-100px;border-bottom-color:#1a3853;border-left-width:230px;border-right-width:230px}
+.trees{position:absolute;bottom:42px;left:0;right:0;display:flex;justify-content:space-around;color:#0a2c2a;font-size:55px;text-shadow:0 4px #dbe8e9}.trees i{font-style:normal;transform:scaleX(.8)}
+.house{position:absolute;bottom:49px;width:105px;height:73px;background:#7a4650;border:2px solid #d9c49c;box-shadow:0 0 22px #ffcf7840}.house b{position:absolute;left:-10px;top:-34px;width:0;height:0;border-left:60px solid transparent;border-right:60px solid transparent;border-bottom:40px solid #b8c7cb}.house span{position:absolute;left:15px;top:20px;width:19px;height:27px;background:#f9d98b;box-shadow:0 0 15px #ffdb8a}.house i{position:absolute;right:15px;top:20px;width:19px;height:27px;background:#f9d98b;box-shadow:0 0 15px #ffdb8a}.house-one{left:22%;transform:scale(.85);background:#5a5262}.house-two{left:44%;bottom:43px;z-index:2}.house-three{right:17%;transform:scale(.72);background:#53606a}
+.snow-ground{position:absolute;bottom:0;height:48px;background:#f4f7f4;width:100%;border-radius:50% 50% 0 0}.village-caption{position:absolute;bottom:10px;z-index:3;width:100%;font:italic 12px "Cormorant Garamond";color:#536574}
+.name-card{width:min(410px,92vw);text-align:left;margin:5px auto 0}.name-card label{display:block;font:500 17px "Cormorant Garamond";color:#f7eddb;margin-bottom:10px}.name-entry{display:flex;align-items:center;gap:10px;padding:7px 8px 7px 15px;background:#ffffff0d;border:1px solid #ffffff40;border-radius:3px}.name-entry>span{color:var(--gold)}.name-entry input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:white;font:13px "DM Sans";padding:9px 0}.name-entry input::placeholder{color:#9eacbc}.name-entry button{height:38px;width:42px;border:0;background:var(--gold);color:#17283a;font-size:23px;cursor:pointer;border-radius:2px;transition:.2s}.name-entry button:hover{background:#f5dda4;transform:translateX(2px)}.name-card small{display:block;color:#91a0b2;font-size:10px;margin-top:10px}
+.scroll-note{font-size:8px;letter-spacing:2px;color:#73869a;margin-top:35px}.scroll-note span{color:var(--gold);font-size:15px;margin-left:8px}
+.hidden{display:none!important}
+.surprise-screen{padding-top:80px}.hello{font-size:22px;color:#cdd7e0;margin:28px 0 0}.hello strong{color:var(--gold);font-weight:600}h2{font-size:clamp(43px,6vw,68px);line-height:.98;margin:12px 0 16px;letter-spacing:-1px}.message-intro{font-size:13px;line-height:1.8;color:#bdc9d7}
+.gift-button{position:relative;background:none;border:0;display:flex;flex-direction:column;align-items:center;cursor:pointer;margin:18px auto 28px;color:var(--gold)}.gift-box{font-size:94px;filter:drop-shadow(0 12px 20px #0008);transition:transform .35s}.gift-button:hover .gift-box{transform:translateY(-8px) rotate(-5deg)}.gift-glow{position:absolute;top:30px;width:110px;height:90px;background:#f7d68a;filter:blur(45px);opacity:.25}.gift-hint{font-size:9px;letter-spacing:2px;margin-top:4px}
+.letter{width:min(570px,94vw);background:linear-gradient(145deg,#fffaf0,#f2e5cc);color:#283446;padding:35px clamp(22px,6vw,58px) 28px;box-shadow:0 20px 70px #0007;position:relative;animation:unfold .7s ease both;border:1px solid #e4cf9e}.letter:before{content:"";position:absolute;inset:9px;border:1px solid #c7ad78;pointer-events:none}
+@keyframes unfold{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.letter-top,.letter-footer{font-size:8px;letter-spacing:3px;color:#9b7942;font-weight:700}.letter-icon{font-size:24px;color:#b18b4c;margin:18px}.letter h3{font-size:37px;margin:0 0 17px;color:#7d3440}.letter h3 span{color:#a67d3b}.letter p{font:16px/1.65 "Cormorant Garamond";margin:12px 0}.letter .wish-line{font-weight:700;color:#765d39}.signature{font:italic 18px "Cormorant Garamond";margin:23px 0 18px}.signature span{color:#a23e4a}.letter-footer{border-top:1px solid #d8c59e;padding-top:15px}
+.again-btn{border:1px solid #ffffff40;color:#e9dfca;background:#ffffff0b;padding:11px 18px;font:11px "DM Sans";cursor:pointer;margin-top:24px;border-radius:2px}.again-btn:hover{background:#ffffff18}
+footer{position:relative;z-index:1;text-align:center;padding:22px 12px;color:#73869a;font-size:8px;letter-spacing:2px;border-top:1px solid #ffffff10}footer span{color:#d88a8b}footer b{color:var(--gold);padding:0 7px}
+@media(max-width:600px){.topbar{height:64px}.screen{padding-top:45px}.village{height:210px;margin-top:25px}.house-one{left:12%}.house-three{right:9%}.house-two{left:39%}.mountain{border-left-width:140px;border-right-width:140px}.trees{font-size:45px}.scroll-note{margin-top:26px}.surprise-screen{padding-top:55px}.letter{padding-top:28px;padding-bottom:24px}.letter p{font-size:15px}}
+
+/* Music controls */
+.music-controls{display:flex;align-items:center;gap:8px}
+.track-btn{border:1px solid #ffffff28;background:#ffffff08;color:#d8c9a8;border-radius:30px;padding:9px 12px;font:500 10px "DM Sans";cursor:pointer}
+.track-btn:hover{background:#ffffff18}
+.tree-feature{width:min(680px,95vw);margin:34px auto 26px;padding:25px 12px 20px;border:1px solid #ffffff18;background:radial-gradient(ellipse at 50% 65%,#d8b76d12,transparent 62%);position:relative}
+.tree-heading h2{font-size:clamp(34px,5vw,48px);margin:13px 0 7px}
+.tree-heading p{font-size:12px;color:#b9c7d5;margin:0}
+.tree3d{width:100%;height:clamp(340px,58vw,480px);max-height:480px;touch-action:none;cursor:grab;position:relative}
+.tree3d:active{cursor:grabbing}
+.tree3d canvas{display:block;width:100%;height:100%}
+.tree-hint{font-size:8px;letter-spacing:2px;color:#d8c18a}
+@media(max-width:600px){.music-controls{gap:5px}.music-btn{padding:8px 10px}.track-btn{padding:8px 9px;font-size:9px}.tree-feature{margin-top:28px;padding-left:5px;padding-right:5px}.tree3d{height:360px}}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07152b" />
+  <meta name="description" content="A little Christmas and New Year magic for friends." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>Christmas Wonderland 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky-glow"></div>
+  <div id="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Christmas Wonderland home"><span>✦</span> WINTER WISHES</a>
+    <div class="music-controls">
+      <button id="musicBtn" class="music-btn" type="button" aria-label="Toggle music"><span id="musicIcon">♫</span><span id="musicLabel">Play music</span></button>
+      <button id="trackBtn" class="track-btn" type="button">♫ Jingle Bells</button>
+    </div>
+    <audio id="uploadedTrack" src="Jinglepiano.mp3" preload="metadata" loop></audio>
+  </header>
+
+  <main>
+    <section id="welcome" class="screen welcome-screen">
+      <div class="eyebrow"><span></span> A LITTLE MAGIC JUST FOR YOU <span></span></div>
+      <h1>Welcome to<br><em>Christmas Wonderland</em></h1>
+      <p class="intro">Where every snowflake carries a wish<br class="desktop-only"> and every heart deserves a little magic.</p>
+
+      <div class="village" aria-label="Illustration of a snowy Christmas village">
+        <div class="moon"></div><div class="starfield">✦　·　✧　　　·　✦　　✧　·　　✦</div>
+        <div class="mountain m1"></div><div class="mountain m2"></div>
+        <div class="trees"><i>♠</i><i>♠</i><i>♠</i><i>♠</i><i>♠</i><i>♠</i></div>
+        <div class="house house-one"><b></b><span></span><i></i></div>
+        <div class="house house-two"><b></b><span></span><i></i></div>
+        <div class="house house-three"><b></b><span></span><i></i></div>
+        <div class="snow-ground"></div>
+        <div class="village-caption">A quiet place for warm wishes</div>
+      </div>
+
+      <section class="tree-feature" aria-label="Interactive 3D Christmas tree">
+        <div class="tree-heading">
+          <div class="eyebrow"><span></span> A LITTLE CHRISTMAS WONDER <span></span></div>
+          <h2>Make a wish <em>under the tree.</em></h2>
+          <p>Drag to turn the tree. Tap its glowing decorations for a little sparkle.</p>
+        </div>
+        <div id="tree3d" class="tree3d" role="img" aria-label="Interactive 3D Christmas tree"></div>
+        <div class="tree-hint">✦ DRAG TO ROTATE &nbsp; · &nbsp; TAP AN ORNAMENT ✦</div>
+      </section>
+
+      <form id="nameForm" class="name-card">
+        <label for="visitorName">First, what should we call you?</label>
+        <div class="name-entry">
+          <span>❄</span><input id="visitorName" name="visitorName" maxlength="32" autocomplete="given-name" placeholder="Enter your name..." required />
+          <button type="submit" aria-label="Enter the village">→</button>
+        </div>
+        <small>Your name unlocks a little surprise. No password needed.</small>
+      </form>
+      <div class="scroll-note">SCROLL A LITTLE, DREAM A LOT <span>↓</span></div>
+    </section>
+
+    <section id="surprise" class="screen surprise-screen hidden">
+      <div class="eyebrow"><span></span> A MESSAGE FROM THE HEART <span></span></div>
+      <p class="hello">Dear <strong id="friendName">friend</strong>,</p>
+      <h2>You've made it to<br><em>the most wonderful time.</em></h2>
+      <p class="message-intro">A little gift is waiting beneath the tree.<br>Go on… it has your name on it.</p>
+      <button id="giftBtn" class="gift-button" type="button" aria-label="Open your Christmas gift">
+        <span class="gift-glow"></span><span class="gift-box">🎁</span><span class="gift-hint">TAP TO OPEN YOUR GIFT</span>
+      </button>
+      <article id="letter" class="letter hidden">
+        <div class="letter-top">✦ A CHRISTMAS LETTER ✦</div>
+        <div class="letter-icon">❄</div>
+        <h3>Merry Christmas, <span id="letterName">friend</span>!</h3>
+        <p>May your Christmas be wrapped in love, filled with laughter, and brightened by the people who make life special.</p>
+        <p>May your christmas be grateful.</p>
+        <p>Nange nka <b>Bruno</b> nkwifurije Noheri nziza n'umwaka mushya muhire<br>
+        Warakoze kumbera inshuti nziza muri byose kandi wambaye hafi.</p>
+        <p>None rero aka kanya ni ako kugira ngo twongere dutekereze<br>
+        kuhashize ariko tunarebe kuhazaza.Rero nshuti yange nkwifurije<br>
+      amahirwe n'imigisha mu mwaka mushya dutangiye uzawurye ntuzakurye</p>
+        <p>As a new year begins, may you find courage for every new journey, strength for every challenge, and countless reasons to smile. May your dreams grow bigger and your days become kinder.</p>
+        <p class="wish-line">Wishing you peace, joy, good health and beautiful new beginnings in 2027.</p>
+        <div class="signature">With warm wishes <span>♥</span></div>
+        <div class="letter-footer">MERRY CHRISTMAS & HAPPY NEW YEAR</div>
+      </article>
+      <button id="againBtn" class="again-btn hidden" type="button">← Back to the beginning</button>
+    </section>
+  </main>
+
+  <footer>MADE WITH <span>♥</span> AND A LITTLE CHRISTMAS MAGIC <b>·</b> 2026 / 2027</footer>
+  <script src="script.js"></script>
+  <script type="module" src="tree.js"></script>
+</body>
+</html>
